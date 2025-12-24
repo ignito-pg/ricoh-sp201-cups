@@ -1,0 +1,17 @@
+# Compiled binary
+rastertoricohjbig
+
+# Object files
+*.o
+*.obj
+
+# macOS
+.DS_Store
+*.dylib
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
